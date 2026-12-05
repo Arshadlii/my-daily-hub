@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Hub</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <span class="brand-icon">✦</span>
+            <h2>Daily Hub</h2>
+        </div>
+
+        <p class="menu-title">WORKSPACE</p>
+
+        <nav class="navigation">
+
+            <button class="nav-item active" id="allNav">
+                <span>▦</span> All Websites
+            </button>
+
+            <button class="nav-item" id="favoriteNav">
+                <span>★</span> Favorites
+            </button>
+
+            <button class="nav-item" id="addNav">
+                <span>＋</span> Add Website
+            </button>
+
+        </nav>
+
+        <p class="menu-title">YOUR TOOLS</p>
+
+        <div class="sidebar-info">
+            <span>🚀</span>
+            <div>
+                <strong>My Daily Hub</strong>
+                <small>Your digital workspace</small>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <p>Personal Dashboard</p>
+            <small>Version 2.0</small>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="top-header">
+
+            <div>
+                <h1>Good to see you! 👋</h1>
+                <p>Everything you need, just one click away.</p>
+            </div>
+
+            <div class="header-actions">
+                <div class="date-time">
+                    <span id="clock">00:00:00</span>
+                    <small id="date"></small>
+                </div>
+
+                <button id="themeToggle" class="theme-button">
+                    ☀️
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- SEARCH -->
+        <section class="search-section">
+
+            <span class="search-icon">⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search websites, tools and resources..."
+            >
+
+            <span class="search-hint">SEARCH</span>
+
+        </section>
+
+
+<!-- DASHBOARD STATISTICS -->
+
+<section class="stats-grid">
+
+    <div class="stat-card">
+        <div class="stat-icon">🌐</div>
+        <div>
+            <h3 id="totalWebsites">0</h3>
+            <p>Total Websites</p>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">⭐</div>
+        <div>
+            <h3 id="totalFavorites">0</h3>
+            <p>Favorites</p>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">👆</div>
+        <div>
+            <h3 id="totalVisits">0</h3>
+            <p>Total Visits</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- RECENTLY VISITED -->
+
+<section class="recent-section">
+
+    <h2>Recently Visited</h2>
+
+    <p>Your latest website activity.</p>
+
+    <div id="recentWebsites" class="recent-grid"></div>
+
+</section>
+
+
+
+        <!-- ADD WEBSITE -->
+        <section class="add-section" id="addSection">
+
+            
+<div class="section-heading">
+    <div>
+        <h2>My Websites</h2>
+        <p>Your saved shortcuts in one place.</p>
+    </div>
+</div>
+
+<div class="backup-actions">
+
+    <button id="exportBtn">
+        ↓ Export Backup
+    </button>
+
+    <button id="importBtn">
+        ↑ Import Backup
+    </button>
+
+    <input
+        type="file"
+        id="importFile"
+        accept=".json,application/json"
+        hidden
+    >
+
+</div>
+
+
+            <div class="form-grid">
+
+                <input
+                    type="text"
+                    id="siteName"
+                    placeholder="Website name"
+                >
+
+                <input
+                    type="url"
+                    id="siteUrl"
+                    placeholder="Website URL"
+                >
+
+                <select id="siteCategory">
+
+                    <option value="Development">Development</option>
+                    <option value="Coding">Coding</option>
+                    <option value="AI Tools">AI Tools</option>
+                    <option value="Career">Career</option>
+                    <option value="Data Analytics">Data Analytics</option>
+                    <option value="College">College</option>
+                    <option value="Daily Use">Daily Use</option>
+
+                </select>
+
+                <button id="addWebsite">
+                    + Add Website
+                </button>
+
+            </div>
+
+
+<div class="custom-category">
+
+    <input
+        type="text"
+        id="newCategory"
+        placeholder="Create your own category"
+    >
+
+    <button id="addCategory">
+        + Create Category
+    </button>
+
+</div>
+
+
+        </section>
+
+
+        <!-- WEBSITES -->
+        <section class="websites-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Websites</h2>
+                    <p>Your saved shortcuts in one place.</p>
+                </div>
+            </div>
+
+            <div id="websiteContainer" class="website-grid">
+            </div>
+
+        </section>
+
+        <footer>
+            My Daily Hub © 2026 · Built for productivity
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
